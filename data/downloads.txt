@@ -1,0 +1,2 @@
+file:data/landscape.png results/08/landscape.png
+file:data/melody.mp3 results/08/melody.mp3
